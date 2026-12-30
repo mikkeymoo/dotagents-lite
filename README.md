@@ -15,7 +15,7 @@ A session that is already running does not change. Start a new one.
 
 ## Update it
 
-Push to this repository's default branch. Claude caches the setup result for
+Push to `main`. Claude caches the setup result for
 about two days, so new sessions can lag behind a push. To get a change sooner:
 
 - in the current session, run `/dotagents update`
