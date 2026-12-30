@@ -1,0 +1,1 @@
+It’s a fair question, and I don’t have a tidy answer. We didn’t plan the migration, they’re still unsure about the cutover date, and I can’t say who’ll sign off. The team isn’t ready, but it’s close, and there’s no reason to wait past March if the numbers hold. We haven’t seen the final test run, so I won’t promise it. Nobody’s blaming anyone, and that’s fine with me.

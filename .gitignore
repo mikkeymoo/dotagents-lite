@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+node_modules/
+.env*
+.claude/CURRENT_TASK.md
+.arena/
