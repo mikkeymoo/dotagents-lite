@@ -13,7 +13,7 @@ and the pull request replace that pause, so write the commit messages and the
 final report for the person who reviews the PR later.
 
 If `$ARGUMENTS` is empty, ask what to build. That is the only question this
-command asks.
+command asks. Include the line `lfg-stop: no request supplied`.
 
 ## Route first
 
@@ -120,5 +120,11 @@ which stop fired and what the tree looks like now.
 - This does not replace implementing by hand → `/simplify` → `/code-review` → `/commit`.
   Run those by hand when the change is one you want to see before it ships;
   reach for this when the change is routine and the acceptance command is real.
+- A Stop hook, `lfg-guard`, checks this run. It sends the turn back once if the
+  `accept:` command has not passed after the last edit, or if the `commit` line of
+  the report does not name the branch and commit that are on `origin`. Keep the
+  `lfg:` and `commit ... pushed to <branch>` lines in the shape shown above.
+- While waiting or answering a status question, include a line
+  `lfg-paused: <reason>`. A stop report includes a line `lfg-stop: <reason>`.
 - Run acceptance in its own shell call after all edits. A compound call that both
   writes source and tests is weak evidence that the final tree passes.

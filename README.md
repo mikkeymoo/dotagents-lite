@@ -34,7 +34,8 @@ about two days, so new sessions can lag behind a push. To get a change sooner:
 Hooks: `destructive-gate` blocks force-pushes, `rm -rf` on root or home, and
 downloads piped to a shell. `edit-gate` blocks broken JSON and garbled encoding.
 `injection-flag` warns when tool output reads like instructions to an AI.
-`post-format` runs a formatter the project has configured.
+`post-format` runs a formatter the project has configured. `lfg-guard` keeps an
+`/lfg` run open until its acceptance command passed and its commit is pushed.
 
 `settings.json` also turns off commit attribution and the six `web-*` plugins from
 claude.ai that duplicate a skill here. Other claude.ai skills and connectors stay on.
